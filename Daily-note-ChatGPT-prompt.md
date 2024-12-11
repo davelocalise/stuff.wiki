@@ -2,7 +2,7 @@ Writing a prompt for ChatGPT to write the code to enable a daily note on https:/
 
 ***
 
-I would like a script to include in the functions.php file of my wordpress site to do the following:
+I would like a single script written as a plugin file for my wordpress site to do the following:
 
 Combine all the content from posts in the custom post type micropost that do not have a value in the field _included_in_daily_note into a new standard wordpress post. This post should be titled '📅 Daily for for' followed by the date in the format day, month, year. 
 
